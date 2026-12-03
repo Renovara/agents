@@ -10,18 +10,18 @@ tags:
 - canonical:OPERATIONAL_DEMAND_ACTUAL
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_operational_demand_actual_operational_demand_actual
 canonical_report: OPERATIONAL_DEMAND_ACTUAL
 column_count: 8
-row_count: 199245
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 205005
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: INTERVAL_DATETIME
   from: '2024-08-01 00:30:00'
-  to: '2026-11-09 05:00:00'
-size_bytes: 779074
+  to: '2026-12-03 05:00:00'
+size_bytes: 1033328
 primary_key:
 - INTERVAL_DATETIME
 - REGIONID
@@ -36,12 +36,12 @@ AEMO's measured actual operational demand per region, one value per half hour �
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_operational_demand_actual_operational_demand_actual` |
-| Rows | 199,245 |
-| Date range | 2024-08-01 00:30:00 to 2026-11-09 05:00:00 (by `INTERVAL_DATETIME`) |
-| Size on disk | 760.8 KB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 205,005 |
+| Date range | 2024-08-01 00:30:00 to 2026-12-03 05:00:00 (by `INTERVAL_DATETIME`) |
+| Size on disk | 1009.1 KB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

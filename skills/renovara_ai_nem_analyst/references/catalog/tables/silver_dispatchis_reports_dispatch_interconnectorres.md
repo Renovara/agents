@@ -10,18 +10,18 @@ tags:
 - canonical:DISPATCH_INTERCONNECTORRES
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_dispatchis_reports_dispatch_interconnectorres
 canonical_report: DISPATCH_INTERCONNECTORRES
 column_count: 25
-row_count: 5097487
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 5145878
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: SETTLEMENTDATE
   from: '2019-01-01 00:05:00'
-  to: '2026-11-09 05:10:00'
-size_bytes: 182421243
+  to: '2026-12-03 05:10:00'
+size_bytes: 183712744
 primary_key:
 - DISPATCHINTERVAL
 - INTERCONNECTORID
@@ -39,12 +39,12 @@ DISPATCHINTERCONNECTORRES sets out MW flow and losses on each interconnector for
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_dispatchis_reports_dispatch_interconnectorres` |
-| Rows | 5,097,487 |
-| Date range | 2019-01-01 00:05:00 to 2026-11-09 05:10:00 (by `SETTLEMENTDATE`) |
-| Size on disk | 174.0 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 5,145,878 |
+| Date range | 2019-01-01 00:05:00 to 2026-12-03 05:10:00 (by `SETTLEMENTDATE`) |
+| Size on disk | 175.2 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 
@@ -54,7 +54,7 @@ DISPATCHINTERCONNECTORRES sets out MW flow and losses on each interconnector for
 | `schema_version` | `int` |  |
 | `SETTLEMENTDATE` | `timestamp` | Market date starting at 04:05 (parsed to timestamp in silver). Timestamp is in AEST or Australia/Brisbane. |
 | `RUNNO` | `smallint` | Dispatch run no; always 1 |
-| `INTERCONNECTORID` | `string` | Interconnector identifier |
+| `INTERCONNECTORID` | `string` | Interconnector identifier. Seven: N-Q-MNSP1 (Terranora), NSW1-QLD1 (QNI), VIC1-NSW1, V-SA (Heywood), V-S-MNSP1 (Murraylink), T-V-MNSP1 (Basslink) and, since 1 October 2026, NSW1-SA1 (Project EnergyConnect). Positive flow is from the first-named region to the second. |
 | `DISPATCHINTERVAL` | `bigint` | Dispatch period identifier, from 001 to 288 in format YYYYMMDDPPP. |
 | `INTERVENTION` | `tinyint` | Intervention case or not |
 | `METEREDMWFLOW` | `decimal(15,5)` | Metered MW Flow from SCADA. |

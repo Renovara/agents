@@ -10,18 +10,18 @@ tags:
 - canonical:P5MIN_INTERCONNECTORSOLN
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_p5_reports_p5min_interconnectorsoln
 canonical_report: P5MIN_INTERCONNECTORSOLN
 column_count: 24
-row_count: 7501422
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 8082030
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: INTERVAL_DATETIME
   from: '2025-11-19 00:05:00'
-  to: '2026-11-09 06:10:00'
-size_bytes: 209585230
+  to: '2026-12-03 06:10:00'
+size_bytes: 225492258
 primary_key:
 - INTERCONNECTORID
 - INTERVAL_DATETIME
@@ -38,12 +38,12 @@ The five-minute predispatch (P5Min) system provides projected dispatch for 12 di
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_p5_reports_p5min_interconnectorsoln` |
-| Rows | 7,501,422 |
-| Date range | 2025-11-19 00:05:00 to 2026-11-09 06:10:00 (by `INTERVAL_DATETIME`) |
-| Size on disk | 199.9 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 8,082,030 |
+| Date range | 2025-11-19 00:05:00 to 2026-12-03 06:10:00 (by `INTERVAL_DATETIME`) |
+| Size on disk | 215.0 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 
@@ -53,7 +53,7 @@ The five-minute predispatch (P5Min) system provides projected dispatch for 12 di
 | `schema_version` | `int` |  |
 | `RUN_DATETIME` | `timestamp` | Unique timestamp identifier for this study |
 | `INTERVENTION` | `tinyint` | 0 = pricing run, 1 = physical run. If there is no intervention in the market, both pricing and physical runs correspond to INTERVENTION = 0. |
-| `INTERCONNECTORID` | `string` | Interconnector identifier |
+| `INTERCONNECTORID` | `string` | Interconnector identifier. Seven: N-Q-MNSP1 (Terranora), NSW1-QLD1 (QNI), VIC1-NSW1, V-SA (Heywood), V-S-MNSP1 (Murraylink), T-V-MNSP1 (Basslink) and, since 1 October 2026, NSW1-SA1 (Project EnergyConnect). Positive flow is from the first-named region to the second. |
 | `INTERVAL_DATETIME` | `timestamp` | Unique identifier for the interval within this study |
 | `METEREDMWFLOW` | `decimal(15,5)` | SCADA MW flow measured at run start. For periods after the first in a P5MIN run, this is the cleared target for the previous period of that run. |
 | `MWFLOW` | `decimal(15,5)` | Cleared interconnector loading level (MW) |

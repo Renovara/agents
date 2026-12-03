@@ -7,12 +7,12 @@ tags:
 - nemweb
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_gbb_nodes_connection_points
 column_count: 15
 row_count: 775
-measured_at: '2026-11-09T03:17:59Z'
+measured_at: '2026-12-03T06:38:00Z'
 size_bytes: 46469
 ---
 
@@ -24,9 +24,9 @@ size_bytes: 46469
 | Rows | 775 |
 | Date range | no recognised time column |
 | Size on disk | 45.4 KB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

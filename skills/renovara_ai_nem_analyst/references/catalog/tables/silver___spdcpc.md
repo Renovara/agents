@@ -10,18 +10,18 @@ tags:
 - canonical:SPDCPC
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver___spdcpc
 canonical_report: SPDCPC
 column_count: 9
-row_count: 2369925
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 2491748
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: EFFECTIVEDATE
   from: '2025-01-01 00:00:00'
-  to: '2026-10-01 00:00:00'
-size_bytes: 4073251
+  to: '2026-11-03 00:00:00'
+size_bytes: 4302552
 primary_key:
 - BIDTYPE
 - CONNECTIONPOINTID
@@ -40,12 +40,12 @@ SPDCONNECTIONPOINTCONSTRAINT contains the LHS factor terms applied to connection
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver___spdcpc` |
-| Rows | 2,369,925 |
-| Date range | 2025-01-01 00:00:00 to 2026-10-01 00:00:00 (by `EFFECTIVEDATE`) |
-| Size on disk | 3.9 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 2,491,748 |
+| Date range | 2025-01-01 00:00:00 to 2026-11-03 00:00:00 (by `EFFECTIVEDATE`) |
+| Size on disk | 4.1 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

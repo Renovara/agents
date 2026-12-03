@@ -46,7 +46,11 @@ DISPATCH_PRICE:
     comment: Regional Override Price before any scaling, capping, or VoLL override.
   - column: APCFLAG
     data_type: SMALLINT
-    comment: Administered Price Cap flag indicating post-processing adjustments.
+    comment: 'Bit flags for adjustments to this interval''s energy price; 0 means none. 1 = administered
+      price cap or floor binding, 2 = value of lost load (VoLL) override applied, 4 = market price cap
+      or floor binding, 8 = price manually overwritten, 16 = price scaled by the inter-regional loss factor.
+      Test one bit with (APCFLAG & 1) <> 0: a non-zero value is not by itself an administered price. The
+      FCAS prices carry their own *APCFLAG columns.'
   - column: MARKETSUSPENDEDFLAG
     data_type: SMALLINT
     comment: Indicates if market was suspended.

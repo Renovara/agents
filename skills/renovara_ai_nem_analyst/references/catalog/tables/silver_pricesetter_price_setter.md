@@ -7,17 +7,17 @@ tags:
 - nemweb
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_pricesetter_price_setter
 column_count: 11
-row_count: 86760632
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 87730878
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: SETTLEMENTDATE
   from: '2019-01-01 04:05:00'
-  to: '2026-10-01 04:00:00'
-size_bytes: 461734762
+  to: '2026-11-01 04:00:00'
+size_bytes: 467139906
 ---
 
 # Coverage
@@ -25,12 +25,12 @@ size_bytes: 461734762
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_pricesetter_price_setter` |
-| Rows | 86,760,632 |
-| Date range | 2019-01-01 04:05:00 to 2026-10-01 04:00:00 (by `SETTLEMENTDATE`) |
-| Size on disk | 440.3 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 87,730,878 |
+| Date range | 2019-01-01 04:05:00 to 2026-11-01 04:00:00 (by `SETTLEMENTDATE`) |
+| Size on disk | 445.5 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

@@ -10,18 +10,18 @@ tags:
 - canonical:DISPATCH_REGIONSUM
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_dispatchis_reports_dispatch_regionsum
 canonical_report: DISPATCH_REGIONSUM
 column_count: 138
-row_count: 4238495
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 4273060
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: SETTLEMENTDATE
   from: '2019-01-01 00:05:00'
-  to: '2026-11-09 05:10:00'
-size_bytes: 656970750
+  to: '2026-12-03 05:10:00'
+size_bytes: 663358149
 primary_key:
 - DISPATCHINTERVAL
 - INTERVENTION
@@ -39,12 +39,12 @@ DISPATCHREGIONSUM sets out the 5-minute solution for each dispatch run for each 
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_dispatchis_reports_dispatch_regionsum` |
-| Rows | 4,238,495 |
-| Date range | 2019-01-01 00:05:00 to 2026-11-09 05:10:00 (by `SETTLEMENTDATE`) |
-| Size on disk | 626.5 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 4,273,060 |
+| Date range | 2019-01-01 00:05:00 to 2026-12-03 05:10:00 (by `SETTLEMENTDATE`) |
+| Size on disk | 632.6 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

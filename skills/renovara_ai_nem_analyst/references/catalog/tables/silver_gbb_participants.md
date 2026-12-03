@@ -7,13 +7,13 @@ tags:
 - nemweb
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_gbb_participants
 column_count: 13
-row_count: 260
-measured_at: '2026-11-09T03:17:59Z'
-size_bytes: 34753
+row_count: 261
+measured_at: '2026-12-03T06:38:00Z'
+size_bytes: 43210
 ---
 
 # Coverage
@@ -21,12 +21,12 @@ size_bytes: 34753
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_gbb_participants` |
-| Rows | 260 |
+| Rows | 261 |
 | Date range | no recognised time column |
-| Size on disk | 33.9 KB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Size on disk | 42.2 KB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

@@ -10,18 +10,18 @@ tags:
 - canonical:PARTICIPANT_REGISTRATION_DUDETAIL
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver___participant_registration_dudetail
 canonical_report: PARTICIPANT_REGISTRATION_DUDETAIL
 column_count: 36
-row_count: 40055
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 44543
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: EFFECTIVEDATE
   from: '1998-10-25 00:00:00'
-  to: '2026-10-09 00:00:00'
-size_bytes: 190469
+  to: '2026-11-10 00:00:00'
+size_bytes: 275781
 primary_key:
 - EFFECTIVEDATE
 - DUID
@@ -38,12 +38,12 @@ DUDETAIL sets out a records specific details for each unit including start type 
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver___participant_registration_dudetail` |
-| Rows | 40,055 |
-| Date range | 1998-10-25 00:00:00 to 2026-10-09 00:00:00 (by `EFFECTIVEDATE`) |
-| Size on disk | 186.0 KB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 44,543 |
+| Date range | 1998-10-25 00:00:00 to 2026-11-10 00:00:00 (by `EFFECTIVEDATE`) |
+| Size on disk | 269.3 KB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

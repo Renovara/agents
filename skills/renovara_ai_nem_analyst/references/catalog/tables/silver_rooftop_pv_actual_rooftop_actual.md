@@ -10,18 +10,18 @@ tags:
 - canonical:ROOFTOP_ACTUAL
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_rooftop_pv_actual_rooftop_actual
 canonical_report: ROOFTOP_ACTUAL
 column_count: 8
-row_count: 2652105
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 2663625
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: INTERVAL_DATETIME
   from: '2019-01-01 00:30:00'
-  to: '2026-11-09 04:30:00'
-size_bytes: 8262472
+  to: '2026-12-03 04:30:00'
+size_bytes: 8337574
 primary_key:
 - INTERVAL_DATETIME
 - TYPE
@@ -37,12 +37,12 @@ AEMO's estimate of regional rooftop solar (distributed PV) actual generation for
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_rooftop_pv_actual_rooftop_actual` |
-| Rows | 2,652,105 |
-| Date range | 2019-01-01 00:30:00 to 2026-11-09 04:30:00 (by `INTERVAL_DATETIME`) |
-| Size on disk | 7.9 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 2,663,625 |
+| Date range | 2019-01-01 00:30:00 to 2026-12-03 04:30:00 (by `INTERVAL_DATETIME`) |
+| Size on disk | 8.0 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

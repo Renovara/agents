@@ -10,18 +10,18 @@ tags:
 - canonical:GENCONSET
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver___genconset
 canonical_report: GENCONSET
 column_count: 9
-row_count: 149171
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 156506
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: EFFECTIVEDATE
   from: '2025-01-01 00:00:00'
-  to: '2026-10-01 00:00:00'
-size_bytes: 809455
+  to: '2026-11-03 00:00:00'
+size_bytes: 863026
 primary_key:
 - EFFECTIVEDATE
 - GENCONID
@@ -39,12 +39,12 @@ GENCONSET maps generic constraint sets (GENCONSETID) to the individual constrain
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver___genconset` |
-| Rows | 149,171 |
-| Date range | 2025-01-01 00:00:00 to 2026-10-01 00:00:00 (by `EFFECTIVEDATE`) |
-| Size on disk | 790.5 KB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 156,506 |
+| Date range | 2025-01-01 00:00:00 to 2026-11-03 00:00:00 (by `EFFECTIVEDATE`) |
+| Size on disk | 842.8 KB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

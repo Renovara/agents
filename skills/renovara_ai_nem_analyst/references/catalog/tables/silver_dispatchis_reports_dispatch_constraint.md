@@ -10,18 +10,18 @@ tags:
 - canonical:DISPATCH_CONSTRAINT
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_dispatchis_reports_dispatch_constraint
 canonical_report: DISPATCH_CONSTRAINT
 column_count: 16
-row_count: 218416779
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 225390493
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: SETTLEMENTDATE
   from: '2024-09-05 00:05:00'
-  to: '2026-11-09 05:10:00'
-size_bytes: 2190638247
+  to: '2026-12-03 05:10:00'
+size_bytes: 2256727857
 primary_key:
 - CONSTRAINTID
 - DISPATCHINTERVAL
@@ -39,12 +39,12 @@ DISPATCHCONSTRAINT sets out details of all binding and interregion constraints i
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_dispatchis_reports_dispatch_constraint` |
-| Rows | 218,416,779 |
-| Date range | 2024-09-05 00:05:00 to 2026-11-09 05:10:00 (by `SETTLEMENTDATE`) |
-| Size on disk | 2.0 GB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 225,390,493 |
+| Date range | 2024-09-05 00:05:00 to 2026-12-03 05:10:00 (by `SETTLEMENTDATE`) |
+| Size on disk | 2.1 GB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

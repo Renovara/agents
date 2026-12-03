@@ -9,18 +9,18 @@ tags:
 - canonical:PREDISPATCH_REGION_PRICES
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_predispatchis_reports_predispatch_region_prices
 canonical_report: PREDISPATCH_REGION_PRICES
 column_count: 37
-row_count: 4743565
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 5062875
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: LASTCHANGED
   from: '2025-11-18 00:32:25'
-  to: '2026-11-09 05:01:50'
-size_bytes: 45412822
+  to: '2026-12-03 05:01:37'
+size_bytes: 47962251
 primary_key:
 - DATETIME
 - REGIONID
@@ -35,12 +35,12 @@ PREDISPATCHPRICE records predispatch prices for each region by period for each p
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_predispatchis_reports_predispatch_region_prices` |
-| Rows | 4,743,565 |
-| Date range | 2025-11-18 00:32:25 to 2026-11-09 05:01:50 (by `LASTCHANGED`) |
-| Size on disk | 43.3 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 5,062,875 |
+| Date range | 2025-11-18 00:32:25 to 2026-12-03 05:01:37 (by `LASTCHANGED`) |
+| Size on disk | 45.7 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

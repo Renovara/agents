@@ -140,6 +140,17 @@ date(from_utc_timestamp(current_timestamp(), 'Australia/Brisbane'))
   `INITIAL_ENERGY_STORAGE` is at its start).
 - **Interconnector flow** in an interval is `MWFLOW`; energy transferred over a
   period is `METEREDMWFLOW`.
+- **There are seven interconnectors, six before 1 October 2026.** `NSW1-SA1`
+  (Project EnergyConnect, New South Wales to South Australia) has been in the
+  dispatch tables since the interval ending 2026-10-01 00:05. The others are
+  `N-Q-MNSP1` (Terranora), `NSW1-QLD1` (QNI), `VIC1-NSW1`, `V-SA` (Heywood),
+  `V-S-MNSP1` (Murraylink) and `T-V-MNSP1` (Basslink). Positive flow is from
+  the first-named region to the second. South Australia's imports from
+  1 October 2026 are `V-SA` + `V-S-MNSP1` + `NSW1-SA1`; the last
+  carried about 195 MW (average of the absolute flow) in November 2026.
+  `NSW1-SA1`, `V-SA` and `VIC1-NSW1` form a
+  loop, so power can flow around it. Do not hard-code a list of
+  interconnectors: read the identifiers from the data.
 - **FCAS** has ten markets, including raise and lower 1-second. A unit's
   revenue (or cost) per service is its enablement in `dispatch_unit_solution`
   × that service's regional price ÷ 12, per interval. Energy revenue, unlike

@@ -9,18 +9,18 @@ tags:
 - canonical:PARTICIPANT_REGISTRATION_DUDETAILSUMMARY
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver___participant_registration_dudetailsummary
 canonical_report: PARTICIPANT_REGISTRATION_DUDETAILSUMMARY
 column_count: 31
-row_count: 433915
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 457290
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: LASTCHANGED
   from: '2007-06-13 12:29:29'
-  to: '2026-10-07 16:50:26'
-size_bytes: 4616648
+  to: '2026-11-06 15:48:21'
+size_bytes: 4936503
 primary_key:
 - DUID
 - START_DATE
@@ -36,12 +36,12 @@ DUDETAILSUMMARY sets out a single summary unit table so reducing the need for pa
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver___participant_registration_dudetailsummary` |
-| Rows | 433,915 |
-| Date range | 2007-06-13 12:29:29 to 2026-10-07 16:50:26 (by `LASTCHANGED`) |
-| Size on disk | 4.4 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 457,290 |
+| Date range | 2007-06-13 12:29:29 to 2026-11-06 15:48:21 (by `LASTCHANGED`) |
+| Size on disk | 4.7 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

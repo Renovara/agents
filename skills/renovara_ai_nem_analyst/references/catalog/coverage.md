@@ -7,9 +7,9 @@ tags:
 - coverage
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
-measured_at: '2026-11-09T03:17:59Z'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
+measured_at: '2026-12-03T06:38:00Z'
 totals:
   aemo_live_tables: 437
   aemo_all_tables: 571

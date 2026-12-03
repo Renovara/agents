@@ -10,18 +10,18 @@ tags:
 - canonical:DISPATCH_CASE_SOLUTION
 generated:
   by: renovara-okf-builder/1.0
-  at: '2026-11-10T00:22:53Z'
-stale_after: '2027-02-07'
+  at: '2026-12-03T06:39:18Z'
+stale_after: '2027-03-03'
 renovara_table: external_data.nemweb.silver_dispatchis_reports_dispatch_case_solution
 canonical_report: DISPATCH_CASE_SOLUTION
 column_count: 27
-row_count: 229021
-measured_at: '2026-11-09T03:17:59Z'
+row_count: 235934
+measured_at: '2026-12-03T06:38:00Z'
 coverage:
   column: SETTLEMENTDATE
   from: '2024-09-05 00:05:00'
-  to: '2026-11-09 05:10:00'
-size_bytes: 6491298
+  to: '2026-12-03 05:10:00'
+size_bytes: 6713643
 primary_key:
 - RUNNO
 - SETTLEMENTDATE
@@ -36,12 +36,12 @@ DISPATCHCASESOLUTION shows information relating to the complete dispatch run. Th
 |  |  |
 |---|---|
 | Qualified name | `external_data.nemweb.silver_dispatchis_reports_dispatch_case_solution` |
-| Rows | 229,021 |
-| Date range | 2024-09-05 00:05:00 to 2026-11-09 05:10:00 (by `SETTLEMENTDATE`) |
-| Size on disk | 6.2 MB |
-| Measured at | `2026-11-09T03:17:59Z` |
+| Rows | 235,934 |
+| Date range | 2024-09-05 00:05:00 to 2026-12-03 05:10:00 (by `SETTLEMENTDATE`) |
+| Size on disk | 6.4 MB |
+| Measured at | `2026-12-03T06:38:00Z` |
 
-**Measured 2026-11-09T03:17:59Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
+**Measured 2026-12-03T06:38:00Z.** Row count, date range and size are a point-in-time observation of the live table, not inferred from config — and they are only as current as that timestamp. For a continuously-loading table the real end of the date range has moved on since; treat `to` as a floor, not a ceiling. A query outside the range returns nothing: an empty window, not an error. If exact currency matters, check the table directly.
 
 # Schema
 

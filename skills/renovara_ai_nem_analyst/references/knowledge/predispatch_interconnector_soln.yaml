@@ -22,7 +22,9 @@ PREDISPATCH_INTERCONNECTOR_SOLN:
     comment: SPD Pre-Dispatch run number, typically 1; increments if the case is re-run
   - column: INTERCONNECTORID
     data_type: string
-    comment: Interconnector identifier
+    comment: 'Interconnector identifier. Seven: N-Q-MNSP1 (Terranora), NSW1-QLD1 (QNI), VIC1-NSW1, V-SA
+      (Heywood), V-S-MNSP1 (Murraylink), T-V-MNSP1 (Basslink) and, since 1 October 2026, NSW1-SA1 (Project
+      EnergyConnect). Positive flow is from the first-named region to the second.'
   - column: PERIODID
     data_type: string
     comment: Period count starting from 1 for each Pre-Dispatch run. Use DATETIME to determine half hour
